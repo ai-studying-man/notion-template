@@ -1,0 +1,4 @@
+interface:
+  display_name: "notion-template"
+  short_description: "Recommend Nosion Notion templates and upload drafted pages."
+  default_prompt: "Use $notion-template to match my TXT or MD draft to a Nosion Notion template and prepare a Notion page."

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Notion",
+      "description": "Skills for Notion template matching, page generation, and safe upload workflows.",
+      "skills": ["notion-template"]
+    }
+  ]
+}
+

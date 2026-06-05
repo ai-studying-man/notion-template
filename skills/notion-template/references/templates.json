@@ -1,0 +1,312 @@
+{
+  "source": {
+    "title": "노시언의 30가지 노션템플릿",
+    "url": "https://nosion0.notion.site/30-fd3fed2a4cd64381b294273f64cc97ec",
+    "captured_at": "2026-06-05",
+    "selection_note": "Public Notion API returned more than 30 page blocks. This catalog keeps the first 30 active template pages from the main public list, excluding the expired widget page, paid promo bookmarks, and old-version section."
+  },
+  "templates": [
+    {
+      "id": "routine-tracker",
+      "name": "루틴추적기",
+      "notion_page_id": "355d6798-413f-8098-a104-e9f809b168e7",
+      "url": "https://nosion0.notion.site/355d6798413f8098a104e9f809b168e7",
+      "category": "habit",
+      "intent": "Track repeated habits and routine completion.",
+      "keywords": ["루틴", "습관", "체크", "반복", "일상", "추적", "운동", "독서"],
+      "page_structure": ["목표 루틴", "반복 주기", "체크리스트", "장애물", "주간 회고"]
+    },
+    {
+      "id": "bookshelf",
+      "name": "책장",
+      "notion_page_id": "5378d6aa-5b4b-4d7b-9f2a-01210639ea6e",
+      "url": "https://nosion0.notion.site/5378d6aa5b4b4d7b9f2a01210639ea6e",
+      "category": "knowledge",
+      "intent": "Organize books, reading notes, summaries, and takeaways.",
+      "keywords": ["책", "독서", "요약", "서평", "인사이트", "문장", "저자", "메모"],
+      "page_structure": ["도서 정보", "핵심 요약", "인상 깊은 문장", "실행할 점", "관련 자료"]
+    },
+    {
+      "id": "investment-integrated",
+      "name": "투자 *통합",
+      "notion_page_id": "331d6798-413f-80a5-96bb-e914860fc381",
+      "url": "https://nosion0.notion.site/331d6798413f80a596bbe914860fc381",
+      "category": "finance",
+      "intent": "Manage cross-asset investment notes and portfolio decisions.",
+      "keywords": ["투자", "자산", "포트폴리오", "매수", "매도", "수익률", "리밸런싱"],
+      "page_structure": ["투자 목적", "자산 현황", "매매 기록", "리스크", "다음 액션"]
+    },
+    {
+      "id": "openclo",
+      "name": "오픈클로",
+      "notion_page_id": "329d6798-413f-8013-b341-c8ccfd522f95",
+      "url": "https://nosion0.notion.site/329d6798413f8013b341c8ccfd522f95",
+      "category": "project",
+      "intent": "Capture open-ended project, collaboration, or launch information.",
+      "keywords": ["프로젝트", "오픈", "협업", "런칭", "기획", "공개", "커뮤니티"],
+      "page_structure": ["개요", "목표", "참여자", "진행 상태", "다음 단계"]
+    },
+    {
+      "id": "korean-stocks",
+      "name": "국내주식",
+      "notion_page_id": "2bad6798-413f-80ee-b48f-cec11805f950",
+      "url": "https://nosion0.notion.site/2bad6798413f80eeb48fcec11805f950",
+      "category": "finance",
+      "intent": "Track Korean stock analysis, trades, and watchlists.",
+      "keywords": ["국내주식", "코스피", "코스닥", "종목", "배당", "실적", "차트"],
+      "page_structure": ["종목 개요", "투자 근거", "가격/비중", "체크포인트", "매매 기록"]
+    },
+    {
+      "id": "us-stocks",
+      "name": "미국주식",
+      "notion_page_id": "288d6798-413f-8038-9def-cd54ded8389e",
+      "url": "https://nosion0.notion.site/288d6798413f80389defcd54ded8389e",
+      "category": "finance",
+      "intent": "Track US stock analysis, trades, and watchlists.",
+      "keywords": ["미국주식", "나스닥", "S&P", "ETF", "달러", "배당", "실적"],
+      "page_structure": ["Ticker", "투자 thesis", "재무/실적", "리스크", "매매 계획"]
+    },
+    {
+      "id": "work-and-me-2-5",
+      "name": "일과 나 2.5 (To do list)",
+      "notion_page_id": "2f9d6798-413f-8020-acf5-f15458d57a00",
+      "url": "https://nosion0.notion.site/2f9d6798413f8020acf5f15458d57a00",
+      "category": "productivity",
+      "intent": "Turn work and personal tasks into an actionable to-do system.",
+      "keywords": ["할일", "업무", "투두", "우선순위", "마감", "일정", "실행"],
+      "page_structure": ["오늘 할 일", "우선순위", "마감/일정", "대기 항목", "완료 회고"]
+    },
+    {
+      "id": "business-ledger",
+      "name": "사업 장부",
+      "notion_page_id": "2e4d6798-413f-81ae-a876-f41ef1dc5edb",
+      "url": "https://nosion0.notion.site/2e4d6798413f81aea876f41ef1dc5edb",
+      "category": "business-finance",
+      "intent": "Record business income, expenses, clients, and operational notes.",
+      "keywords": ["사업", "장부", "매출", "비용", "거래처", "세금", "정산"],
+      "page_structure": ["사업 개요", "수입", "지출", "거래/정산", "월간 점검"]
+    },
+    {
+      "id": "mandalart-2",
+      "name": "만다라트 2",
+      "notion_page_id": "2ced6798-413f-804d-abe8-db72709ead0a",
+      "url": "https://nosion0.notion.site/2ced6798413f804dabe8db72709ead0a",
+      "category": "goal-planning",
+      "intent": "Break a central goal into structured sub-goals and actions.",
+      "keywords": ["만다라트", "목표", "계획", "아이디어", "실행", "분해"],
+      "page_structure": ["중심 목표", "8대 영역", "세부 실행", "우선순위", "점검"]
+    },
+    {
+      "id": "okr",
+      "name": "OKR",
+      "notion_page_id": "2d6d6798-413f-803e-8cbc-feedbe4ba2ae",
+      "url": "https://nosion0.notion.site/2d6d6798413f803e8cbcfeedbe4ba2ae",
+      "category": "goal-planning",
+      "intent": "Convert objectives into measurable key results and initiatives.",
+      "keywords": ["OKR", "목표", "핵심결과", "성과", "분기", "지표", "KPI"],
+      "page_structure": ["Objective", "Key Results", "Initiatives", "Confidence", "Review"]
+    },
+    {
+      "id": "work-and-me-2-quadrant",
+      "name": "일과 나 2 (To do list) + 사분면 시간 관리법",
+      "notion_page_id": "1a3d6798-413f-8054-b780-c6a5ba3179aa",
+      "url": "https://nosion0.notion.site/1a3d6798413f8054b780c6a5ba3179aa",
+      "category": "productivity",
+      "intent": "Prioritize tasks with an Eisenhower-style time management matrix.",
+      "keywords": ["사분면", "시간관리", "중요", "긴급", "할일", "우선순위"],
+      "page_structure": ["긴급하고 중요한 일", "중요하지만 긴급하지 않은 일", "위임/대기", "제거", "오늘 실행"]
+    },
+    {
+      "id": "crypto",
+      "name": "암호화폐",
+      "notion_page_id": "2c0d6798-413f-8048-b980-fef0a2269999",
+      "url": "https://nosion0.notion.site/2c0d6798413f8048b980fef0a2269999",
+      "category": "finance",
+      "intent": "Track crypto assets, theses, trades, and risk controls.",
+      "keywords": ["암호화폐", "코인", "비트코인", "이더리움", "거래소", "지갑", "변동성"],
+      "page_structure": ["자산/티커", "투자 근거", "진입/청산 기준", "리스크", "거래 기록"]
+    },
+    {
+      "id": "routine",
+      "name": "루틴",
+      "notion_page_id": "1cbd6798-413f-8097-8c3e-e79d737d39d1",
+      "url": "https://nosion0.notion.site/1cbd6798413f80978c3ee79d737d39d1",
+      "category": "habit",
+      "intent": "Design repeatable daily or weekly routines.",
+      "keywords": ["루틴", "아침", "저녁", "습관", "일과", "반복"],
+      "page_structure": ["루틴 목적", "시간대", "세부 행동", "준비물", "회고"]
+    },
+    {
+      "id": "portfolio",
+      "name": "포트폴리오",
+      "notion_page_id": "258d6798-413f-80a8-9737-ea479c999685",
+      "url": "https://nosion0.notion.site/258d6798413f80a89737ea479c999685",
+      "category": "career",
+      "intent": "Organize work samples, profile, skills, and career proof.",
+      "keywords": ["포트폴리오", "커리어", "작품", "프로젝트", "경력", "소개"],
+      "page_structure": ["프로필", "핵심 역량", "대표 프로젝트", "성과", "연락처"]
+    },
+    {
+      "id": "money-1-budget",
+      "name": "MONEY 1(가계부)",
+      "notion_page_id": "163d6798-413f-80f8-bd1e-c46927a2b594",
+      "url": "https://nosion0.notion.site/163d6798413f80f8bd1ec46927a2b594",
+      "category": "personal-finance",
+      "intent": "Track household budget, income, spending, and savings.",
+      "keywords": ["가계부", "수입", "지출", "예산", "저축", "소비", "정산"],
+      "page_structure": ["월간 예산", "수입", "지출", "저축/투자", "소비 회고"]
+    },
+    {
+      "id": "notion-basic",
+      "name": "노션 베이직",
+      "notion_page_id": "250d6798-413f-8081-a020-d8fd3548eb55",
+      "url": "https://nosion0.notion.site/250d6798413f8081a020d8fd3548eb55",
+      "category": "notion-learning",
+      "intent": "Teach or organize basic Notion usage and beginner setup.",
+      "keywords": ["노션", "기초", "입문", "사용법", "페이지", "데이터베이스"],
+      "page_structure": ["학습 목표", "기본 개념", "따라하기", "자주 쓰는 기능", "다음 학습"]
+    },
+    {
+      "id": "work-and-me-2",
+      "name": "일과 나 2 (To do list)",
+      "notion_page_id": "154d6798-413f-8072-a82a-d6417eadc375",
+      "url": "https://nosion0.notion.site/154d6798413f8072a82ad6417eadc375",
+      "category": "productivity",
+      "intent": "Manage task lists across work and personal life.",
+      "keywords": ["투두", "할일", "업무", "개인", "체크리스트", "마감"],
+      "page_structure": ["Inbox", "오늘", "이번 주", "프로젝트별 할 일", "완료"]
+    },
+    {
+      "id": "travel",
+      "name": "여행",
+      "notion_page_id": "14dd6798-413f-8093-871c-d1392052127b",
+      "url": "https://nosion0.notion.site/14dd6798413f8093871cd1392052127b",
+      "category": "life",
+      "intent": "Plan trips, itineraries, budgets, and travel notes.",
+      "keywords": ["여행", "일정", "숙소", "항공", "예산", "준비물", "코스"],
+      "page_structure": ["여행 개요", "일정표", "예산", "준비물", "기록/후기"]
+    },
+    {
+      "id": "switch-on",
+      "name": "스위치온",
+      "notion_page_id": "1efd6798-413f-8036-81e6-e1ee239c6b8c",
+      "url": "https://nosion0.notion.site/1efd6798413f803681e6e1ee239c6b8c",
+      "category": "health",
+      "intent": "Plan a health reset, diet, or lifestyle activation program.",
+      "keywords": ["스위치온", "건강", "식단", "다이어트", "운동", "관리"],
+      "page_structure": ["현재 상태", "목표", "식단/운동 계획", "체크 기록", "변화 회고"]
+    },
+    {
+      "id": "mandalart",
+      "name": "만다라트",
+      "notion_page_id": "16dd6798-413f-805d-a934-d641417e3436",
+      "url": "https://nosion0.notion.site/16dd6798413f805da934d641417e3436",
+      "category": "goal-planning",
+      "intent": "Explore a goal or idea through a mandalart grid.",
+      "keywords": ["만다라트", "목표", "아이디어", "계획", "브레인스토밍"],
+      "page_structure": ["중심 주제", "주변 8영역", "세부 아이디어", "우선순위", "실행"]
+    },
+    {
+      "id": "second-brain",
+      "name": "세컨드 브레인",
+      "notion_page_id": "24ad6798-413f-8099-827b-eb0301b8fe74",
+      "url": "https://nosion0.notion.site/24ad6798413f8099827beb0301b8fe74",
+      "category": "knowledge",
+      "intent": "Capture and connect notes, resources, projects, and insights.",
+      "keywords": ["세컨드 브레인", "지식관리", "메모", "노트", "자료", "아이디어"],
+      "page_structure": ["캡처", "정리", "연결", "실행 프로젝트", "아카이브"]
+    },
+    {
+      "id": "thought-record",
+      "name": "생각기록",
+      "notion_page_id": "88746c38-e60e-4426-a527-9a41d5058094",
+      "url": "https://nosion0.notion.site/88746c38e60e4426a5279a41d5058094",
+      "category": "reflection",
+      "intent": "Turn thoughts, reflections, and journaling into organized notes.",
+      "keywords": ["생각", "기록", "메모", "회고", "감정", "아이디어", "저널"],
+      "page_structure": ["상황", "생각", "감정", "깨달음", "다음 행동"]
+    },
+    {
+      "id": "inside-out",
+      "name": "인사이드 아웃",
+      "notion_page_id": "8aa4a46e-dc6c-4755-a7c3-4ec153b084d2",
+      "url": "https://nosion0.notion.site/8aa4a46edc6c4755a7c34ec153b084d2",
+      "category": "reflection",
+      "intent": "Map emotions, triggers, inner dialogue, and self-understanding.",
+      "keywords": ["감정", "마음", "내면", "인사이드아웃", "자기이해", "회고"],
+      "page_structure": ["감정 상태", "트리거", "내면의 말", "필요한 것", "돌봄 행동"]
+    },
+    {
+      "id": "subscription-3",
+      "name": "정기 구독 3",
+      "notion_page_id": "119d6798-413f-80b8-a225-d92722276a6d",
+      "url": "https://nosion0.notion.site/119d6798413f80b8a225d92722276a6d",
+      "category": "personal-finance",
+      "intent": "Track recurring subscriptions, renewals, and cancellation decisions.",
+      "keywords": ["구독", "정기결제", "결제일", "해지", "비용", "서비스"],
+      "page_structure": ["구독 목록", "결제 주기", "비용", "사용 여부", "해지/유지 결정"]
+    },
+    {
+      "id": "birthday",
+      "name": "생일",
+      "notion_page_id": "133d6798-413f-80d4-ad5a-d19d498f1f82",
+      "url": "https://nosion0.notion.site/133d6798413f80d4ad5ad19d498f1f82",
+      "category": "life",
+      "intent": "Manage birthdays, relationships, gifts, and reminders.",
+      "keywords": ["생일", "기념일", "선물", "가족", "친구", "알림", "관계"],
+      "page_structure": ["사람", "날짜", "관계 메모", "선물 아이디어", "알림"]
+    },
+    {
+      "id": "health-checkup",
+      "name": "건강검진",
+      "notion_page_id": "1d3d6798-413f-8014-95b2-d556a21e8e76",
+      "url": "https://nosion0.notion.site/1d3d6798413f801495b2d556a21e8e76",
+      "category": "health",
+      "intent": "Organize medical checkups, results, follow-ups, and appointments.",
+      "keywords": ["건강검진", "병원", "검사", "수치", "진료", "예약", "추적"],
+      "page_structure": ["검진 일정", "검사 항목", "결과", "주의사항", "후속 조치"]
+    },
+    {
+      "id": "worry-removal-3-steps",
+      "name": "걱정 제거 3단계",
+      "notion_page_id": "46eb430f-f550-4b6f-87c5-34e362c26ba9",
+      "url": "https://nosion0.notion.site/46eb430ff5504b6f87c534e362c26ba9",
+      "category": "reflection",
+      "intent": "Process worries into facts, options, and next actions.",
+      "keywords": ["걱정", "불안", "문제", "해결", "생각정리", "3단계"],
+      "page_structure": ["걱정 내용", "사실과 해석", "통제 가능/불가능", "해결 옵션", "첫 행동"]
+    },
+    {
+      "id": "health",
+      "name": "건강",
+      "notion_page_id": "18dd6798-413f-80e9-af66-fe9c2fd128d9",
+      "url": "https://nosion0.notion.site/18dd6798413f80e9af66fe9c2fd128d9",
+      "category": "health",
+      "intent": "Track general health habits, symptoms, exercise, and care routines.",
+      "keywords": ["건강", "운동", "수면", "식단", "증상", "컨디션", "관리"],
+      "page_structure": ["건강 목표", "상태 기록", "습관", "측정 지표", "개선 액션"]
+    },
+    {
+      "id": "ai-ranking-top5",
+      "name": "AI 랭킹 Top5",
+      "notion_page_id": "149d6798-413f-80cc-9253-d54a4158624c",
+      "url": "https://nosion0.notion.site/149d6798413f80cc9253d54a4158624c",
+      "category": "research",
+      "intent": "Rank AI tools, ideas, resources, or options with concise criteria.",
+      "keywords": ["AI", "랭킹", "Top5", "비교", "도구", "추천", "순위"],
+      "page_structure": ["평가 기준", "Top 5 목록", "장단점", "추천 대상", "최종 선택"]
+    },
+    {
+      "id": "life-remaining-3",
+      "name": "남은 인생 확인기 3",
+      "notion_page_id": "123d6798-413f-8006-860a-d2d69ad0c668",
+      "url": "https://nosion0.notion.site/123d6798413f8006860ad2d69ad0c668",
+      "category": "life-planning",
+      "intent": "Reflect on time, priorities, life goals, and meaningful next steps.",
+      "keywords": ["인생", "시간", "남은", "목표", "우선순위", "버킷리스트", "삶"],
+      "page_structure": ["현재 위치", "남은 시간 관점", "중요한 가치", "하고 싶은 일", "이번 달 행동"]
+    }
+  ]
+}
+
+
